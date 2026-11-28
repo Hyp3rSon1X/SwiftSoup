@@ -7,6 +7,8 @@ import Foundation
 
 #if os(Windows)
 import WinSDK
+#elseif canImport(wasi_pthread)
+import wasi_pthread
 #endif
 
 
